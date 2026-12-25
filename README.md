@@ -6,11 +6,11 @@ This repository is a personal collection of C and C++ implementations for variou
 
 The project is organized into several directories under `src/`, each serving a specific purpose:
 
--   `src/2019_study/`: Code from a 2019 study period, likely containing solutions to specific problems.
+-   `src/2019_study/`: Problems solved in 2019, including coding contest, informatics olympiad, and C practice problems.
 -   `src/archive_2014_part1/` & `src/archive_2014_part2/`: Archived code from 2014.
 -   `src/c_practice_problems/`: A collection of basic C practice problems.
 -   `src/lecture_materials/`: Code related to lecture materials or specific topics.
--   `src/project1/`: A dedicated directory for a specific project (e.g., Sudoku solver).
+-   `src/project1/`: A Sudoku solver.
 -   `src/reference_algorithms/`: Contains reference implementations or examples of algorithms.
 -   `src/`: Also contains top-level files like `benchmark.c`.
 
