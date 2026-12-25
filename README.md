@@ -37,7 +37,3 @@ Ensure any required `input.txt` files are in the correct location (often the sam
 ## Contributing
 
 This is a personal study repository. Feel free to explore the code.
-
-## License
-
-[Consider adding a license here if you plan to share this publicly, e.g., MIT License.]
